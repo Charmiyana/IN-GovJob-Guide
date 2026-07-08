@@ -1,0 +1,15 @@
+{
+  "name": "govt-job-scraper",
+  "version": "1.0.0",
+  "description": "Web scraper for government job portals using Puppeteer and Cheerio",
+  "main": "scraper.js",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "scrape:headless": "node scraper.js --headless",
+    "scrape:test": "node scraper.js --test"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0",
+    "cheerio": "^1.0.0"
+  }
+}
